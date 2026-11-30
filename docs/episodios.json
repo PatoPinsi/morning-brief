@@ -1,5 +1,13 @@
 [
  {
+  "archivo": "brief-2026-11-30.mp3",
+  "titulo": "Morning Brief - Lunes 30 de noviembre de 2026",
+  "resumen": "Muy buenos días a todos. Hoy es lunes treinta de noviembre de dos mil veintiséis. Bienvenidos a una nueva emisión de nuestro podcast diario de mercados, pensado para que arranques la rueda con la información clave antes de abrir la pantalla. Para empezar, hoy destacamos tres grandes temas. En el pla...",
+  "bytes": 1685808,
+  "fecha_rfc": "Mon, 30 Nov 2026 06:48:30 -0300",
+  "duracion": "06:00"
+ },
+ {
   "archivo": "brief-2026-11-27.mp3",
   "titulo": "Morning Brief - Viernes 27 de noviembre de 2026",
   "resumen": "¡Buen día a todos! Bienvenidos a una nueva edición del podcast matinal de mercados. Hoy es viernes veintisiete de noviembre de dos mil veintiséis. Arrancamos la última jornada de la semana repasando los tres titulares clave del día. Primero, Wall Street se encamina a abrir con fuertes alzas tras el ...",
@@ -110,13 +118,5 @@
   "bytes": 1373904,
   "fecha_rfc": "Tue, 10 Nov 2026 14:50:33 -0300",
   "duracion": "04:46"
- },
- {
-  "archivo": "brief-2026-11-09.mp3",
-  "titulo": "Morning Brief - Lunes 9 de noviembre de 2026",
-  "resumen": "Muy buenos días. Hoy es lunes nueve de noviembre de dos mil veintiséis. Arrancamos la semana con los tres temas del día: primero, fuerte rebote en los futuros de Wall Street que ignoran el ruido corporativo; segundo, el petróleo se derrumba casi seis por ciento tras el aumento de oferta de la OPEP; ...",
-  "bytes": 1669536,
-  "fecha_rfc": "Mon, 09 Nov 2026 17:43:56 -0300",
-  "duracion": "05:54"
  }
 ]
