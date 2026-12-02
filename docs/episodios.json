@@ -1,5 +1,13 @@
 [
  {
+  "archivo": "brief-2026-12-02.mp3",
+  "titulo": "Morning Brief - Miércoles 2 de diciembre de 2026",
+  "resumen": "Muy buenos días a todos. Hoy es miércoles dos de diciembre de dos mil veintiséis. Bienvenidos a una nueva edición del podcast matinal de mercados, pensado especialmente para los asesores y gerentes comerciales que necesitan arrancar la rueda con la información precisa y masticada. Tres titulares par...",
+  "bytes": 1624608,
+  "fecha_rfc": "Wed, 02 Dec 2026 04:58:56 -0300",
+  "duracion": "05:54"
+ },
+ {
   "archivo": "brief-2026-12-01.mp3",
   "titulo": "Morning Brief - Martes 1 de diciembre de 2026",
   "resumen": "Buen martes primero de diciembre para todos. Arrancamos este podcast matinal analizando lo que dejó noviembre y lo que nos espera en esta primera rueda del mes. Hoy los tres temas centrales son: la reacción positiva de los futuros de Wall Street tras un mes difícil, la solidez del Banco Central acum...",
@@ -109,14 +117,6 @@
   "resumen": "Buen día a todos. Hoy es jueves doce de noviembre de dos mil veintiséis. Arrancamos este podcast matinal de mercados con los tres titulares clave del día. En primer lugar, el Tesoro argentino inyectó un billón setecientos mil millones de pesos al mercado tras su última licitación de deuda. En segund...",
   "bytes": 1581984,
   "fecha_rfc": "Thu, 12 Nov 2026 06:48:36 -0300",
-  "duracion": "05:43"
- },
- {
-  "archivo": "brief-2026-11-11.mp3",
-  "titulo": "Morning Brief - Miércoles 11 de noviembre de 2026",
-  "resumen": "Muy buenos días a todos. Miércoles once de noviembre de dos mil veintiséis. Bienvenidos a una nueva emisión de nuestro podcast matinal de mercados, diseñado para asesores financieros y gerentes comerciales. Hoy arrancamos la mañana con tres titulares indispensables para encarar la rueda. Primero, lo...",
-  "bytes": 1637136,
-  "fecha_rfc": "Wed, 11 Nov 2026 14:53:59 -0300",
   "duracion": "05:43"
  }
 ]
