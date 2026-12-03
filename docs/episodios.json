@@ -1,5 +1,13 @@
 [
  {
+  "archivo": "brief-2026-12-03.mp3",
+  "titulo": "Morning Brief - Jueves 3 de diciembre de 2026",
+  "resumen": "Buen día. Es jueves tres de diciembre de dos mil veintiséis. Arrancamos con los tres titulares que definen nuestra apertura. Primero, el mercado global bajo presión con los futuros de Wall Street cayendo por encima del uno por ciento. Segundo, el riesgo país en Argentina que sigue coqueteando con lo...",
+  "bytes": 1472112,
+  "fecha_rfc": "Thu, 03 Dec 2026 09:36:57 -0300",
+  "duracion": "05:03"
+ },
+ {
   "archivo": "brief-2026-12-02.mp3",
   "titulo": "Morning Brief - Miércoles 2 de diciembre de 2026",
   "resumen": "Muy buenos días a todos. Hoy es miércoles dos de diciembre de dos mil veintiséis. Bienvenidos a una nueva edición del podcast matinal de mercados, pensado especialmente para los asesores y gerentes comerciales que necesitan arrancar la rueda con la información precisa y masticada. Tres titulares par...",
@@ -110,13 +118,5 @@
   "bytes": 1741392,
   "fecha_rfc": "Fri, 13 Nov 2026 06:51:10 -0300",
   "duracion": "05:59"
- },
- {
-  "archivo": "brief-2026-11-12.mp3",
-  "titulo": "Morning Brief - Jueves 12 de noviembre de 2026",
-  "resumen": "Buen día a todos. Hoy es jueves doce de noviembre de dos mil veintiséis. Arrancamos este podcast matinal de mercados con los tres titulares clave del día. En primer lugar, el Tesoro argentino inyectó un billón setecientos mil millones de pesos al mercado tras su última licitación de deuda. En segund...",
-  "bytes": 1581984,
-  "fecha_rfc": "Thu, 12 Nov 2026 06:48:36 -0300",
-  "duracion": "05:43"
  }
 ]

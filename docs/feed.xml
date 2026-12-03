@@ -8,6 +8,14 @@
   <itunes:author>Morning Brief</itunes:author>
   <itunes:block>Yes</itunes:block>
   <item>
+    <title>Morning Brief - Jueves 3 de diciembre de 2026</title>
+    <description>Buen día. Es jueves tres de diciembre de dos mil veintiséis. Arrancamos con los tres titulares que definen nuestra apertura. Primero, el mercado global bajo presión con los futuros de Wall Street cayendo por encima del uno por ciento. Segundo, el riesgo país en Argentina que sigue coqueteando con lo...</description>
+    <enclosure url="https://PatoPinsi.github.io/morning-brief/episodios/brief-2026-12-03.mp3" length="1472112" type="audio/mpeg"/>
+    <guid>https://PatoPinsi.github.io/morning-brief/episodios/brief-2026-12-03.mp3</guid>
+    <pubDate>Thu, 03 Dec 2026 09:36:57 -0300</pubDate>
+    <itunes:duration>05:03</itunes:duration>
+  </item>
+  <item>
     <title>Morning Brief - Miércoles 2 de diciembre de 2026</title>
     <description>Muy buenos días a todos. Hoy es miércoles dos de diciembre de dos mil veintiséis. Bienvenidos a una nueva edición del podcast matinal de mercados, pensado especialmente para los asesores y gerentes comerciales que necesitan arrancar la rueda con la información precisa y masticada. Tres titulares par...</description>
     <enclosure url="https://PatoPinsi.github.io/morning-brief/episodios/brief-2026-12-02.mp3" length="1624608" type="audio/mpeg"/>
@@ -118,14 +126,6 @@
     <guid>https://PatoPinsi.github.io/morning-brief/episodios/brief-2026-11-13.mp3</guid>
     <pubDate>Fri, 13 Nov 2026 06:51:10 -0300</pubDate>
     <itunes:duration>05:59</itunes:duration>
-  </item>
-  <item>
-    <title>Morning Brief - Jueves 12 de noviembre de 2026</title>
-    <description>Buen día a todos. Hoy es jueves doce de noviembre de dos mil veintiséis. Arrancamos este podcast matinal de mercados con los tres titulares clave del día. En primer lugar, el Tesoro argentino inyectó un billón setecientos mil millones de pesos al mercado tras su última licitación de deuda. En segund...</description>
-    <enclosure url="https://PatoPinsi.github.io/morning-brief/episodios/brief-2026-11-12.mp3" length="1581984" type="audio/mpeg"/>
-    <guid>https://PatoPinsi.github.io/morning-brief/episodios/brief-2026-11-12.mp3</guid>
-    <pubDate>Thu, 12 Nov 2026 06:48:36 -0300</pubDate>
-    <itunes:duration>05:43</itunes:duration>
   </item>
 </channel>
 </rss>
