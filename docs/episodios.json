@@ -1,5 +1,13 @@
 [
  {
+  "archivo": "brief-2026-12-04.mp3",
+  "titulo": "Morning Brief - Viernes 4 de diciembre de 2026",
+  "resumen": "Muy buenos días a todos. Hoy es viernes cuatro de diciembre de dos mil veintiséis y este es su resumen matutino para arrancar la rueda bien informados. Tres cosas que tenés que saber antes de que abra el mercado: primero, fuerte caída en las acciones tecnológicas de Wall Street por dudas sobre los i...",
+  "bytes": 1662192,
+  "fecha_rfc": "Fri, 04 Dec 2026 06:49:10 -0300",
+  "duracion": "05:56"
+ },
+ {
   "archivo": "brief-2026-12-03.mp3",
   "titulo": "Morning Brief - Jueves 3 de diciembre de 2026",
   "resumen": "Buen día. Es jueves tres de diciembre de dos mil veintiséis. Arrancamos con los tres titulares que definen nuestra apertura. Primero, el mercado global bajo presión con los futuros de Wall Street cayendo por encima del uno por ciento. Segundo, el riesgo país en Argentina que sigue coqueteando con lo...",
@@ -110,13 +118,5 @@
   "bytes": 1689552,
   "fecha_rfc": "Mon, 16 Nov 2026 06:48:48 -0300",
   "duracion": "05:53"
- },
- {
-  "archivo": "brief-2026-11-13.mp3",
-  "titulo": "Morning Brief - Viernes 13 de noviembre de 2026",
-  "resumen": "Muy buenos días a todos. Hoy es viernes trece de noviembre de dos mil veintiséis y este es nuestro resumen financiero matutino, pensado para encarar la rueda bien informados. Arrancamos con los tres títulos centrales del día. Primero, sacudón global en el sector tecnológico tras la renuncia del titu...",
-  "bytes": 1741392,
-  "fecha_rfc": "Fri, 13 Nov 2026 06:51:10 -0300",
-  "duracion": "05:59"
  }
 ]

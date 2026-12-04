@@ -8,6 +8,14 @@
   <itunes:author>Morning Brief</itunes:author>
   <itunes:block>Yes</itunes:block>
   <item>
+    <title>Morning Brief - Viernes 4 de diciembre de 2026</title>
+    <description>Muy buenos días a todos. Hoy es viernes cuatro de diciembre de dos mil veintiséis y este es su resumen matutino para arrancar la rueda bien informados. Tres cosas que tenés que saber antes de que abra el mercado: primero, fuerte caída en las acciones tecnológicas de Wall Street por dudas sobre los i...</description>
+    <enclosure url="https://PatoPinsi.github.io/morning-brief/episodios/brief-2026-12-04.mp3" length="1662192" type="audio/mpeg"/>
+    <guid>https://PatoPinsi.github.io/morning-brief/episodios/brief-2026-12-04.mp3</guid>
+    <pubDate>Fri, 04 Dec 2026 06:49:10 -0300</pubDate>
+    <itunes:duration>05:56</itunes:duration>
+  </item>
+  <item>
     <title>Morning Brief - Jueves 3 de diciembre de 2026</title>
     <description>Buen día. Es jueves tres de diciembre de dos mil veintiséis. Arrancamos con los tres titulares que definen nuestra apertura. Primero, el mercado global bajo presión con los futuros de Wall Street cayendo por encima del uno por ciento. Segundo, el riesgo país en Argentina que sigue coqueteando con lo...</description>
     <enclosure url="https://PatoPinsi.github.io/morning-brief/episodios/brief-2026-12-03.mp3" length="1472112" type="audio/mpeg"/>
@@ -118,14 +126,6 @@
     <guid>https://PatoPinsi.github.io/morning-brief/episodios/brief-2026-11-16.mp3</guid>
     <pubDate>Mon, 16 Nov 2026 06:48:48 -0300</pubDate>
     <itunes:duration>05:53</itunes:duration>
-  </item>
-  <item>
-    <title>Morning Brief - Viernes 13 de noviembre de 2026</title>
-    <description>Muy buenos días a todos. Hoy es viernes trece de noviembre de dos mil veintiséis y este es nuestro resumen financiero matutino, pensado para encarar la rueda bien informados. Arrancamos con los tres títulos centrales del día. Primero, sacudón global en el sector tecnológico tras la renuncia del titu...</description>
-    <enclosure url="https://PatoPinsi.github.io/morning-brief/episodios/brief-2026-11-13.mp3" length="1741392" type="audio/mpeg"/>
-    <guid>https://PatoPinsi.github.io/morning-brief/episodios/brief-2026-11-13.mp3</guid>
-    <pubDate>Fri, 13 Nov 2026 06:51:10 -0300</pubDate>
-    <itunes:duration>05:59</itunes:duration>
   </item>
 </channel>
 </rss>
