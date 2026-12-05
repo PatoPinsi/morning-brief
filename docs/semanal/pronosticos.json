@@ -188,5 +188,26 @@
     "expectativa": "Evaluar las cifras laborales para proyectar la decisión de tasas de la Reserva Federal."
    }
   ]
+ },
+ {
+  "semana": "2026-12-04",
+  "items": [
+   {
+    "tema": "Publicación de las proyecciones del Relevamiento de Expectativas de Mercado",
+    "expectativa": "Analizar las previsiones privadas de inflación de noviembre y crecimiento para verificar el sendero económico."
+   },
+   {
+    "tema": "Intervención del Banco Central en el mercado de cambios",
+    "expectativa": "Monitorear si la autoridad monetaria sostiene el ritmo comprador de divisas tras el cierre de noviembre."
+   },
+   {
+    "tema": "Decisión de tasas y balance de la Reserva Federal",
+    "expectativa": "Seguir la evolución de los rendimientos de la deuda estadounidense ante las señales de política monetaria."
+   },
+   {
+    "tema": "Resultados corporativos en Wall Street",
+    "expectativa": "Evaluar los balances de empresas tecnológicas para medir la firmeza del rebote del Nasdaq."
+   }
+  ]
  }
 ]
