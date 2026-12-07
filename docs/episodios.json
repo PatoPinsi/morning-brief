@@ -1,5 +1,13 @@
 [
  {
+  "archivo": "brief-2026-12-07.mp3",
+  "titulo": "Morning Brief - Lunes 7 de diciembre de 2026",
+  "resumen": "Muy buenos días a todos. Hoy es lunes siete de diciembre de dos mil veintiséis. Bienvenidos a una nueva edición del podcast matinal de mercados, pensado para encarar la rueda con toda la información clave que necesita un asesor financiero antes de la apertura. Hoy destacamos tres temas centrales. En...",
+  "bytes": 1651392,
+  "fecha_rfc": "Mon, 07 Dec 2026 06:48:53 -0300",
+  "duracion": "05:57"
+ },
+ {
   "archivo": "brief-2026-12-04.mp3",
   "titulo": "Morning Brief - Viernes 4 de diciembre de 2026",
   "resumen": "Muy buenos días a todos. Hoy es viernes cuatro de diciembre de dos mil veintiséis y este es su resumen matutino para arrancar la rueda bien informados. Tres cosas que tenés que saber antes de que abra el mercado: primero, fuerte caída en las acciones tecnológicas de Wall Street por dudas sobre los i...",
@@ -110,13 +118,5 @@
   "bytes": 1687392,
   "fecha_rfc": "Tue, 17 Nov 2026 06:49:15 -0300",
   "duracion": "05:47"
- },
- {
-  "archivo": "brief-2026-11-16.mp3",
-  "titulo": "Morning Brief - Lunes 16 de noviembre de 2026",
-  "resumen": "¡Muy buenos días a todos! Hoy es lunes dieciséis de noviembre de dos mil veintiséis. Arrancamos una nueva semana con tres titulares clave para abrir la mañana: la tasa del Tesoro estadounidense a diez años supera el cinco por ciento y mete presión global; el Banco Central hilvanó compras por más de ...",
-  "bytes": 1689552,
-  "fecha_rfc": "Mon, 16 Nov 2026 06:48:48 -0300",
-  "duracion": "05:53"
  }
 ]
