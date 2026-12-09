@@ -1,5 +1,13 @@
 [
  {
+  "archivo": "brief-2026-12-09.mp3",
+  "titulo": "Morning Brief - Miércoles 9 de diciembre de 2026",
+  "resumen": "Muy buenos días a todos. Hoy es miércoles nueve de diciembre de dos mil veintiséis. Arrancamos una jornada clave con los tres temas que marcan la apertura: Javier Milei abrió la puerta a una recompra de deuda soberana y el riesgo país perforó los novecientos puntos básicos; supermiércoles en Wall St...",
+  "bytes": 1645056,
+  "fecha_rfc": "Wed, 09 Dec 2026 06:48:15 -0300",
+  "duracion": "05:52"
+ },
+ {
   "archivo": "brief-2026-12-08.mp3",
   "titulo": "Morning Brief - Martes 8 de diciembre de 2026",
   "resumen": "Muy buenos días. Hoy es martes ocho de diciembre de dos mil veintiséis. Arrancamos este podcast matinal de mercados para encarar la jornada con la información que necesitás antes de hablar con tus clientes. Tres titulares destacados para hoy:\n\nPrimero, los futuros de Wall Street intentan rebotar con...",
@@ -110,13 +118,5 @@
   "bytes": 1723824,
   "fecha_rfc": "Thu, 19 Nov 2026 06:48:53 -0300",
   "duracion": "05:52"
- },
- {
-  "archivo": "brief-2026-11-18.mp3",
-  "titulo": "Morning Brief - Miércoles 18 de noviembre de 2026",
-  "resumen": "Muy buenos días a todos. Hoy es miércoles dieciocho de noviembre de dos mil veintiséis y este es el resumen financiero para arrancar la jornada bien informados. Tres datos clave para empezar hoy: Nvidia salva el clima global tras presentar balances mejores a lo esperado, las acciones argentinas resi...",
-  "bytes": 1656864,
-  "fecha_rfc": "Wed, 18 Nov 2026 06:49:22 -0300",
-  "duracion": "05:50"
  }
 ]
