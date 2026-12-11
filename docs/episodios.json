@@ -1,5 +1,13 @@
 [
  {
+  "archivo": "brief-2026-12-11.mp3",
+  "titulo": "Morning Brief - Viernes 11 de diciembre de 2026",
+  "resumen": "Muy buenos días. Hoy es viernes 11 de diciembre de 2026 y este es el panorama financiero antes de que arranque la rueda. Los tres títulos que tenés que saber antes de operar: primero, día negro en Wall Street tras un endurecimiento de la Reserva Federal que hace crujir al sector tecnológico. Segundo...",
+  "bytes": 1712736,
+  "fecha_rfc": "Fri, 11 Dec 2026 00:26:52 -0300",
+  "duracion": "05:54"
+ },
+ {
   "archivo": "brief-2026-12-10.mp3",
   "titulo": "Morning Brief - Jueves 10 de diciembre de 2026",
   "resumen": "Muy buenos días a todos. Hoy es jueves diez de diciembre de dos mil veintiséis. Arrancamos este podcast de mercados con los tres temas del día. Primero, la Reserva Federal volvió a subir las tasas de interés y proyecta un esquema más duro para dos mil veintisiete, lo que genera bajas en los futuros ...",
@@ -110,13 +118,5 @@
   "bytes": 1671408,
   "fecha_rfc": "Mon, 23 Nov 2026 06:49:03 -0300",
   "duracion": "05:58"
- },
- {
-  "archivo": "brief-2026-11-20.mp3",
-  "titulo": "Morning Brief - Viernes 20 de noviembre de 2026",
-  "resumen": "Muy buenos días a todos. Hoy es viernes veinte de noviembre de dos mil veintiséis y arrancamos este resumen de mercados para la mesa comercial con los tres titulares clave de la jornada. En primer lugar, viernes negro en las bolsas internacionales por una fuerte corrección tecnológica. En segundo lu...",
-  "bytes": 1609200,
-  "fecha_rfc": "Fri, 20 Nov 2026 15:37:04 -0300",
-  "duracion": "05:46"
  }
 ]
