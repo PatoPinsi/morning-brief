@@ -209,5 +209,26 @@
     "expectativa": "Evaluar los balances de empresas tecnológicas para medir la firmeza del rebote del Nasdaq."
    }
   ]
+ },
+ {
+  "semana": "2026-12-12",
+  "items": [
+   {
+    "tema": "Cierre y liquidación de la licitación del Tesoro",
+    "expectativa": "Monitorear la renovación de vencimientos en pesos tras la última colocación del año."
+   },
+   {
+    "tema": "Ritmo de intervención cambiaria del Banco Central",
+    "expectativa": "Evaluar si la autoridad monetaria retoma las compras consistentes para engrosar las reservas brutas."
+   },
+   {
+    "tema": "Publicación del dato de inflación en Estados Unidos",
+    "expectativa": "Analizar la evolución del índice de precios al consumidor para proyectar los próximos pasos de la Reserva Federal."
+   },
+   {
+    "tema": "Balances corporativos en Wall Street",
+    "expectativa": "Seguir los reportes financieros de compañías como Oracle y Micron para calibrar la demanda del sector tecnológico."
+   }
+  ]
  }
 ]
