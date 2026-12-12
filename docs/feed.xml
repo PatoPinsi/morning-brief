@@ -8,6 +8,14 @@
   <itunes:author>Morning Brief</itunes:author>
   <itunes:block>Yes</itunes:block>
   <item>
+    <title>Morning Brief - Sábado 12 de diciembre de 2026</title>
+    <description>Muy buenos días a todos, feliz sábado doce de diciembre de dos mil veintiséis. Arrancamos el fin de semana con el resumen de mercados para que estés un paso adelante. Tres titulares para abrir el día: primero, el Tesoro renovó el noventa y uno por ciento de sus vencimientos e inyectó más de un billó...</description>
+    <enclosure url="https://PatoPinsi.github.io/morning-brief/episodios/brief-2026-12-12.mp3" length="1653408" type="audio/mpeg"/>
+    <guid>https://PatoPinsi.github.io/morning-brief/episodios/brief-2026-12-12.mp3</guid>
+    <pubDate>Sat, 12 Dec 2026 00:22:47 -0300</pubDate>
+    <itunes:duration>05:46</itunes:duration>
+  </item>
+  <item>
     <title>Morning Brief - Viernes 11 de diciembre de 2026</title>
     <description>Muy buenos días. Hoy es viernes 11 de diciembre de 2026 y este es el panorama financiero antes de que arranque la rueda. Los tres títulos que tenés que saber antes de operar: primero, día negro en Wall Street tras un endurecimiento de la Reserva Federal que hace crujir al sector tecnológico. Segundo...</description>
     <enclosure url="https://PatoPinsi.github.io/morning-brief/episodios/brief-2026-12-11.mp3" length="1712736" type="audio/mpeg"/>
@@ -120,14 +128,6 @@ Primero, los futuros de Wall Street intentan rebotar con...</description>
     <guid>https://PatoPinsi.github.io/morning-brief/episodios/brief-2026-11-24.mp3</guid>
     <pubDate>Tue, 24 Nov 2026 06:48:46 -0300</pubDate>
     <itunes:duration>05:51</itunes:duration>
-  </item>
-  <item>
-    <title>Morning Brief - Lunes 23 de noviembre de 2026</title>
-    <description>Muy buenos días a todos. Lunes veintitrés de noviembre de dos mil veintiséis. Bienvenidos a una nueva edición del podcast de mercados para el equipo comercial. Arrancamos la semana con tres claves indispensables antes de que abra la rueda: primero, fuerte rebote en Wall Street con los futuros buscan...</description>
-    <enclosure url="https://PatoPinsi.github.io/morning-brief/episodios/brief-2026-11-23.mp3" length="1671408" type="audio/mpeg"/>
-    <guid>https://PatoPinsi.github.io/morning-brief/episodios/brief-2026-11-23.mp3</guid>
-    <pubDate>Mon, 23 Nov 2026 06:49:03 -0300</pubDate>
-    <itunes:duration>05:58</itunes:duration>
   </item>
 </channel>
 </rss>

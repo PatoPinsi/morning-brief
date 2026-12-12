@@ -1,5 +1,13 @@
 [
  {
+  "archivo": "brief-2026-12-12.mp3",
+  "titulo": "Morning Brief - Sábado 12 de diciembre de 2026",
+  "resumen": "Muy buenos días a todos, feliz sábado doce de diciembre de dos mil veintiséis. Arrancamos el fin de semana con el resumen de mercados para que estés un paso adelante. Tres titulares para abrir el día: primero, el Tesoro renovó el noventa y uno por ciento de sus vencimientos e inyectó más de un billó...",
+  "bytes": 1653408,
+  "fecha_rfc": "Sat, 12 Dec 2026 00:22:47 -0300",
+  "duracion": "05:46"
+ },
+ {
   "archivo": "brief-2026-12-11.mp3",
   "titulo": "Morning Brief - Viernes 11 de diciembre de 2026",
   "resumen": "Muy buenos días. Hoy es viernes 11 de diciembre de 2026 y este es el panorama financiero antes de que arranque la rueda. Los tres títulos que tenés que saber antes de operar: primero, día negro en Wall Street tras un endurecimiento de la Reserva Federal que hace crujir al sector tecnológico. Segundo...",
@@ -110,13 +118,5 @@
   "bytes": 1632816,
   "fecha_rfc": "Tue, 24 Nov 2026 06:48:46 -0300",
   "duracion": "05:51"
- },
- {
-  "archivo": "brief-2026-11-23.mp3",
-  "titulo": "Morning Brief - Lunes 23 de noviembre de 2026",
-  "resumen": "Muy buenos días a todos. Lunes veintitrés de noviembre de dos mil veintiséis. Bienvenidos a una nueva edición del podcast de mercados para el equipo comercial. Arrancamos la semana con tres claves indispensables antes de que abra la rueda: primero, fuerte rebote en Wall Street con los futuros buscan...",
-  "bytes": 1671408,
-  "fecha_rfc": "Mon, 23 Nov 2026 06:49:03 -0300",
-  "duracion": "05:58"
  }
 ]
