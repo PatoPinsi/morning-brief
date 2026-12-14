@@ -1,5 +1,13 @@
 [
  {
+  "archivo": "brief-2026-12-14.mp3",
+  "titulo": "Morning Brief - Lunes 14 de diciembre de 2026",
+  "resumen": "Muy buenos días. Hoy es lunes catorce de diciembre de dos mil veintiséis. Arrancamos la semana con los tres titulares clave antes de que suene la campana. Primero, rebote en Wall Street tras una semana difícil, con la mirada puesta en una seguidilla clave de decisiones de bancos centrales. Segundo, ...",
+  "bytes": 1643040,
+  "fecha_rfc": "Mon, 14 Dec 2026 06:49:31 -0300",
+  "duracion": "05:40"
+ },
+ {
   "archivo": "brief-2026-12-12.mp3",
   "titulo": "Morning Brief - Sábado 12 de diciembre de 2026",
   "resumen": "Muy buenos días a todos, feliz sábado doce de diciembre de dos mil veintiséis. Arrancamos el fin de semana con el resumen de mercados para que estés un paso adelante. Tres titulares para abrir el día: primero, el Tesoro renovó el noventa y uno por ciento de sus vencimientos e inyectó más de un billó...",
@@ -110,13 +118,5 @@
   "bytes": 1722528,
   "fecha_rfc": "Wed, 25 Nov 2026 06:48:53 -0300",
   "duracion": "05:59"
- },
- {
-  "archivo": "brief-2026-11-24.mp3",
-  "titulo": "Morning Brief - Martes 24 de noviembre de 2026",
-  "resumen": "Muy buenos días a todos. Hoy es martes veinticuatro de noviembre de dos mil veintiséis y este es el panorama financiero de la mañana para arrancar la jornada bien informados. Tres titulares para destacar antes de la apertura: fuerte rebote en Wall Street de la mano de Nvidia, importante recuperación...",
-  "bytes": 1632816,
-  "fecha_rfc": "Tue, 24 Nov 2026 06:48:46 -0300",
-  "duracion": "05:51"
  }
 ]
