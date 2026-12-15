@@ -8,6 +8,14 @@
   <itunes:author>Morning Brief</itunes:author>
   <itunes:block>Yes</itunes:block>
   <item>
+    <title>Morning Brief - Martes 15 de diciembre de 2026</title>
+    <description>Muy buenos días a todos. Hoy es martes quince de diciembre de dos mil veintiséis y este es el panorama financiero para arrancar la rueda bien informados. Tres titulares para empezar el día. Primero, Wall Street busca rebotar con fuerza tras los sólidos resultados de Oracle que reaniman al sector tec...</description>
+    <enclosure url="https://PatoPinsi.github.io/morning-brief/episodios/brief-2026-12-15.mp3" length="1755216" type="audio/mpeg"/>
+    <guid>https://PatoPinsi.github.io/morning-brief/episodios/brief-2026-12-15.mp3</guid>
+    <pubDate>Tue, 15 Dec 2026 04:40:14 -0300</pubDate>
+    <itunes:duration>05:57</itunes:duration>
+  </item>
+  <item>
     <title>Morning Brief - Lunes 14 de diciembre de 2026</title>
     <description>Muy buenos días. Hoy es lunes catorce de diciembre de dos mil veintiséis. Arrancamos la semana con los tres titulares clave antes de que suene la campana. Primero, rebote en Wall Street tras una semana difícil, con la mirada puesta en una seguidilla clave de decisiones de bancos centrales. Segundo, ...</description>
     <enclosure url="https://PatoPinsi.github.io/morning-brief/episodios/brief-2026-12-14.mp3" length="1643040" type="audio/mpeg"/>
@@ -120,14 +128,6 @@ Primero, los futuros de Wall Street intentan rebotar con...</description>
     <guid>https://PatoPinsi.github.io/morning-brief/episodios/brief-2026-11-26.mp3</guid>
     <pubDate>Thu, 26 Nov 2026 06:48:25 -0300</pubDate>
     <itunes:duration>04:54</itunes:duration>
-  </item>
-  <item>
-    <title>Morning Brief - Miércoles 25 de noviembre de 2026</title>
-    <description>Muy buenos días a todos. Miércoles veinticinco de noviembre de dos mil veintiséis. Arrancamos un nuevo episodio de nuestro resumen de mercados para ponernos a punto antes de que abra la rueda. Tres titulares para entender dónde estamos parados hoy: primero, la economía argentina entra en recesión té...</description>
-    <enclosure url="https://PatoPinsi.github.io/morning-brief/episodios/brief-2026-11-25.mp3" length="1722528" type="audio/mpeg"/>
-    <guid>https://PatoPinsi.github.io/morning-brief/episodios/brief-2026-11-25.mp3</guid>
-    <pubDate>Wed, 25 Nov 2026 06:48:53 -0300</pubDate>
-    <itunes:duration>05:59</itunes:duration>
   </item>
 </channel>
 </rss>

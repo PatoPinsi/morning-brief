@@ -1,5 +1,13 @@
 [
  {
+  "archivo": "brief-2026-12-15.mp3",
+  "titulo": "Morning Brief - Martes 15 de diciembre de 2026",
+  "resumen": "Muy buenos días a todos. Hoy es martes quince de diciembre de dos mil veintiséis y este es el panorama financiero para arrancar la rueda bien informados. Tres titulares para empezar el día. Primero, Wall Street busca rebotar con fuerza tras los sólidos resultados de Oracle que reaniman al sector tec...",
+  "bytes": 1755216,
+  "fecha_rfc": "Tue, 15 Dec 2026 04:40:14 -0300",
+  "duracion": "05:57"
+ },
+ {
   "archivo": "brief-2026-12-14.mp3",
   "titulo": "Morning Brief - Lunes 14 de diciembre de 2026",
   "resumen": "Muy buenos días. Hoy es lunes catorce de diciembre de dos mil veintiséis. Arrancamos la semana con los tres titulares clave antes de que suene la campana. Primero, rebote en Wall Street tras una semana difícil, con la mirada puesta en una seguidilla clave de decisiones de bancos centrales. Segundo, ...",
@@ -110,13 +118,5 @@
   "bytes": 1410048,
   "fecha_rfc": "Thu, 26 Nov 2026 06:48:25 -0300",
   "duracion": "04:54"
- },
- {
-  "archivo": "brief-2026-11-25.mp3",
-  "titulo": "Morning Brief - Miércoles 25 de noviembre de 2026",
-  "resumen": "Muy buenos días a todos. Miércoles veinticinco de noviembre de dos mil veintiséis. Arrancamos un nuevo episodio de nuestro resumen de mercados para ponernos a punto antes de que abra la rueda. Tres titulares para entender dónde estamos parados hoy: primero, la economía argentina entra en recesión té...",
-  "bytes": 1722528,
-  "fecha_rfc": "Wed, 25 Nov 2026 06:48:53 -0300",
-  "duracion": "05:59"
  }
 ]
