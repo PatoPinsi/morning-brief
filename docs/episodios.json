@@ -1,5 +1,13 @@
 [
  {
+  "archivo": "brief-2026-12-16.mp3",
+  "titulo": "Morning Brief - Miércoles 16 de diciembre de 2026",
+  "resumen": "Muy buenos días. Hoy es miércoles dieciséis de diciembre de dos mil veintiséis. Arrancamos con los tres títulos clave para encarar la jornada. Primero, señal política y financiera de peso: Scott Bessent confirmó la renovación del swap con Estados Unidos y Luis Caputo analiza una recompra de deuda. S...",
+  "bytes": 1613808,
+  "fecha_rfc": "Wed, 16 Dec 2026 01:45:11 -0300",
+  "duracion": "05:32"
+ },
+ {
   "archivo": "brief-2026-12-15.mp3",
   "titulo": "Morning Brief - Martes 15 de diciembre de 2026",
   "resumen": "Muy buenos días a todos. Hoy es martes quince de diciembre de dos mil veintiséis y este es el panorama financiero para arrancar la rueda bien informados. Tres titulares para empezar el día. Primero, Wall Street busca rebotar con fuerza tras los sólidos resultados de Oracle que reaniman al sector tec...",
@@ -110,13 +118,5 @@
   "bytes": 1697184,
   "fecha_rfc": "Fri, 27 Nov 2026 06:48:44 -0300",
   "duracion": "05:55"
- },
- {
-  "archivo": "brief-2026-11-26.mp3",
-  "titulo": "Morning Brief - Jueves 26 de noviembre de 2026",
-  "resumen": "Buen día. Es jueves veintiséis de noviembre de dos mil veintiséis. Arrancamos este repaso financiero con tres titulares clave: la volatilidad vuelve a Wall Street ante dudas por el sector tecnológico y la inteligencia artificial, el riesgo país argentino cerró en mil sesenta y siete puntos básicos t...",
-  "bytes": 1410048,
-  "fecha_rfc": "Thu, 26 Nov 2026 06:48:25 -0300",
-  "duracion": "04:54"
  }
 ]
