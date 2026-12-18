@@ -230,5 +230,22 @@
     "expectativa": "Seguir los reportes financieros de compañías como Oracle y Micron para calibrar la demanda del sector tecnológico."
    }
   ]
+ },
+ {
+  "semana": "2026-12-18",
+  "items": [
+   {
+    "tema": "Revisión del acuerdo con el FMI",
+    "expectativa": "Confirmar si el directorio aprueba la revisión técnica y habilita un desembolso cercano a ochocientos millones de dólares."
+   },
+   {
+    "tema": "Sostenibilidad de las reservas del BCRA",
+    "expectativa": "Monitorear si el Banco Central logra mantener las reservas brutas por encima de los cincuenta mil millones de dólares."
+   },
+   {
+    "tema": "Inflación y actividad económica en Estados Unidos",
+    "expectativa": "Evaluar la reacción de los rendimientos de los bonos del Tesoro ante nuevos datos de precios y actividad."
+   }
+  ]
  }
 ]
