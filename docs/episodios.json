@@ -1,5 +1,13 @@
 [
  {
+  "archivo": "brief-2026-12-18.mp3",
+  "titulo": "Morning Brief - Viernes 18 de diciembre de 2026",
+  "resumen": "Buen día a todos, feliz viernes dieciocho de diciembre de dos mil veintiséis. Arrancamos esta última rueda de la semana repasando lo más importante para encarar la jornada bien informados. Tres titulares para abrir el día:\n\nPrimero, fuerte rally de los activos argentinos: subieron los bonos soberano...",
+  "bytes": 1667520,
+  "fecha_rfc": "Fri, 18 Dec 2026 06:49:39 -0300",
+  "duracion": "05:54"
+ },
+ {
   "archivo": "brief-2026-12-17.mp3",
   "titulo": "Morning Brief - Jueves 17 de diciembre de 2026",
   "resumen": "Buen día a todos. Hoy es jueves 17 de diciembre de 2026. Arrancamos este podcast matinal de mercados para encarar la jornada comercial con todo lo que tenés que saber antes de que suene la campana.\n\nTres titulares para empezar:\nPrimero, fuerte rebote en Wall Street liderado por el sector tecnológico...",
@@ -110,13 +118,5 @@
   "bytes": 1406304,
   "fecha_rfc": "Tue, 01 Dec 2026 06:49:09 -0300",
   "duracion": "05:05"
- },
- {
-  "archivo": "brief-2026-11-30.mp3",
-  "titulo": "Morning Brief - Lunes 30 de noviembre de 2026",
-  "resumen": "Muy buenos días a todos. Hoy es lunes treinta de noviembre de dos mil veintiséis. Bienvenidos a una nueva emisión de nuestro podcast diario de mercados, pensado para que arranques la rueda con la información clave antes de abrir la pantalla. Para empezar, hoy destacamos tres grandes temas. En el pla...",
-  "bytes": 1685808,
-  "fecha_rfc": "Mon, 30 Nov 2026 06:48:30 -0300",
-  "duracion": "06:00"
  }
 ]

@@ -8,6 +8,16 @@
   <itunes:author>Morning Brief</itunes:author>
   <itunes:block>Yes</itunes:block>
   <item>
+    <title>Morning Brief - Viernes 18 de diciembre de 2026</title>
+    <description>Buen día a todos, feliz viernes dieciocho de diciembre de dos mil veintiséis. Arrancamos esta última rueda de la semana repasando lo más importante para encarar la jornada bien informados. Tres titulares para abrir el día:
+
+Primero, fuerte rally de los activos argentinos: subieron los bonos soberano...</description>
+    <enclosure url="https://PatoPinsi.github.io/morning-brief/episodios/brief-2026-12-18.mp3" length="1667520" type="audio/mpeg"/>
+    <guid>https://PatoPinsi.github.io/morning-brief/episodios/brief-2026-12-18.mp3</guid>
+    <pubDate>Fri, 18 Dec 2026 06:49:39 -0300</pubDate>
+    <itunes:duration>05:54</itunes:duration>
+  </item>
+  <item>
     <title>Morning Brief - Jueves 17 de diciembre de 2026</title>
     <description>Buen día a todos. Hoy es jueves 17 de diciembre de 2026. Arrancamos este podcast matinal de mercados para encarar la jornada comercial con todo lo que tenés que saber antes de que suene la campana.
 
@@ -123,14 +133,6 @@ Primero, los futuros de Wall Street intentan rebotar con...</description>
     <guid>https://PatoPinsi.github.io/morning-brief/episodios/brief-2026-12-01.mp3</guid>
     <pubDate>Tue, 01 Dec 2026 06:49:09 -0300</pubDate>
     <itunes:duration>05:05</itunes:duration>
-  </item>
-  <item>
-    <title>Morning Brief - Lunes 30 de noviembre de 2026</title>
-    <description>Muy buenos días a todos. Hoy es lunes treinta de noviembre de dos mil veintiséis. Bienvenidos a una nueva emisión de nuestro podcast diario de mercados, pensado para que arranques la rueda con la información clave antes de abrir la pantalla. Para empezar, hoy destacamos tres grandes temas. En el pla...</description>
-    <enclosure url="https://PatoPinsi.github.io/morning-brief/episodios/brief-2026-11-30.mp3" length="1685808" type="audio/mpeg"/>
-    <guid>https://PatoPinsi.github.io/morning-brief/episodios/brief-2026-11-30.mp3</guid>
-    <pubDate>Mon, 30 Nov 2026 06:48:30 -0300</pubDate>
-    <itunes:duration>06:00</itunes:duration>
   </item>
 </channel>
 </rss>
