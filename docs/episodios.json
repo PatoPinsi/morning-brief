@@ -1,5 +1,13 @@
 [
  {
+  "archivo": "brief-2026-12-22.mp3",
+  "titulo": "Morning Brief - Martes 22 de diciembre de 2026",
+  "resumen": "Buen martes para todos, soy su conductor y esto es el resumen de mercados para arrancar el día con todo. Es veintidós de diciembre de dos mil veintiséis. Los tres temas que marcan la agenda: el riesgo país argentino que perfora los ochocientos puntos básicos, las reservas del Banco Central que super...",
+  "bytes": 1459584,
+  "fecha_rfc": "Tue, 22 Dec 2026 06:49:48 -0300",
+  "duracion": "05:09"
+ },
+ {
   "archivo": "brief-2026-12-21.mp3",
   "titulo": "Morning Brief - Lunes 21 de diciembre de 2026",
   "resumen": "Muy buenos días a todos. Es lunes veintiuno de diciembre de dos mil veintiséis. Arrancamos una semana corta, previa a la Navidad, con estos tres títulos para tu agenda: primero, el optimismo en Wall Street que busca cerrar el año en alta; segundo, Argentina frente a una semana de definiciones financ...",
@@ -110,13 +118,5 @@
   "bytes": 1472112,
   "fecha_rfc": "Thu, 03 Dec 2026 09:36:57 -0300",
   "duracion": "05:03"
- },
- {
-  "archivo": "brief-2026-12-02.mp3",
-  "titulo": "Morning Brief - Miércoles 2 de diciembre de 2026",
-  "resumen": "Muy buenos días a todos. Hoy es miércoles dos de diciembre de dos mil veintiséis. Bienvenidos a una nueva edición del podcast matinal de mercados, pensado especialmente para los asesores y gerentes comerciales que necesitan arrancar la rueda con la información precisa y masticada. Tres titulares par...",
-  "bytes": 1624608,
-  "fecha_rfc": "Wed, 02 Dec 2026 04:58:56 -0300",
-  "duracion": "05:54"
  }
 ]
