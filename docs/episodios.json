@@ -1,5 +1,13 @@
 [
  {
+  "archivo": "brief-2026-12-24.mp3",
+  "titulo": "Morning Brief - Jueves 24 de diciembre de 2026",
+  "resumen": "Muy buenos días a todos. Hoy es jueves veinticuatro de diciembre de dos mil veintiséis y este es el panorama financiero que necesitás para arrancar la rueda antes del brindis de Nochebuena. Tres títulos para empezar la mañana. Primero, Wall Street cotiza al alza impulsado por la tregua comercial ent...",
+  "bytes": 1689264,
+  "fecha_rfc": "Thu, 24 Dec 2026 06:49:42 -0300",
+  "duracion": "05:56"
+ },
+ {
   "archivo": "brief-2026-12-23.mp3",
   "titulo": "Morning Brief - Miércoles 23 de diciembre de 2026",
   "resumen": "<guion\nMuy buenos días. Es miércoles veintitrés de diciembre de dos mil veintiséis. Bienvenidos a esta edición especial del podcast de mercado para cerrar la jornada antes de la Nochebuena. Los tres temas que marcan el pulso hoy son: la cautela global ante el dato de inflación en Estados Unidos, el ...",
@@ -110,13 +118,5 @@
   "bytes": 1651392,
   "fecha_rfc": "Mon, 07 Dec 2026 06:48:53 -0300",
   "duracion": "05:57"
- },
- {
-  "archivo": "brief-2026-12-04.mp3",
-  "titulo": "Morning Brief - Viernes 4 de diciembre de 2026",
-  "resumen": "Muy buenos días a todos. Hoy es viernes cuatro de diciembre de dos mil veintiséis y este es su resumen matutino para arrancar la rueda bien informados. Tres cosas que tenés que saber antes de que abra el mercado: primero, fuerte caída en las acciones tecnológicas de Wall Street por dudas sobre los i...",
-  "bytes": 1662192,
-  "fecha_rfc": "Fri, 04 Dec 2026 06:49:10 -0300",
-  "duracion": "05:56"
  }
 ]
