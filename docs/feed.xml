@@ -8,6 +8,14 @@
   <itunes:author>Morning Brief</itunes:author>
   <itunes:block>Yes</itunes:block>
   <item>
+    <title>Morning Brief - Viernes 25 de diciembre de 2026</title>
+    <description>Muy buenos días. Hoy es viernes veinticinco de diciembre de dos mil veintiséis. Feliz Navidad para todos los que están del otro lado de la pantalla o del auricular. Arrancamos este informe especial de feriado con los tres títulos clave para ordenar el panorama antes del cierre del año. Primero, Wall...</description>
+    <enclosure url="https://PatoPinsi.github.io/morning-brief/episodios/brief-2026-12-25.mp3" length="1702944" type="audio/mpeg"/>
+    <guid>https://PatoPinsi.github.io/morning-brief/episodios/brief-2026-12-25.mp3</guid>
+    <pubDate>Fri, 25 Dec 2026 06:49:46 -0300</pubDate>
+    <itunes:duration>05:56</itunes:duration>
+  </item>
+  <item>
     <title>Morning Brief - Jueves 24 de diciembre de 2026</title>
     <description>Muy buenos días a todos. Hoy es jueves veinticuatro de diciembre de dos mil veintiséis y este es el panorama financiero que necesitás para arrancar la rueda antes del brindis de Nochebuena. Tres títulos para empezar la mañana. Primero, Wall Street cotiza al alza impulsado por la tregua comercial ent...</description>
     <enclosure url="https://PatoPinsi.github.io/morning-brief/episodios/brief-2026-12-24.mp3" length="1689264" type="audio/mpeg"/>
@@ -126,14 +134,6 @@ Primero, los futuros de Wall Street intentan rebotar con...</description>
     <guid>https://PatoPinsi.github.io/morning-brief/episodios/brief-2026-12-08.mp3</guid>
     <pubDate>Tue, 08 Dec 2026 06:48:17 -0300</pubDate>
     <itunes:duration>05:58</itunes:duration>
-  </item>
-  <item>
-    <title>Morning Brief - Lunes 7 de diciembre de 2026</title>
-    <description>Muy buenos días a todos. Hoy es lunes siete de diciembre de dos mil veintiséis. Bienvenidos a una nueva edición del podcast matinal de mercados, pensado para encarar la rueda con toda la información clave que necesita un asesor financiero antes de la apertura. Hoy destacamos tres temas centrales. En...</description>
-    <enclosure url="https://PatoPinsi.github.io/morning-brief/episodios/brief-2026-12-07.mp3" length="1651392" type="audio/mpeg"/>
-    <guid>https://PatoPinsi.github.io/morning-brief/episodios/brief-2026-12-07.mp3</guid>
-    <pubDate>Mon, 07 Dec 2026 06:48:53 -0300</pubDate>
-    <itunes:duration>05:57</itunes:duration>
   </item>
 </channel>
 </rss>
