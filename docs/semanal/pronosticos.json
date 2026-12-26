@@ -247,5 +247,22 @@
     "expectativa": "Evaluar la reacción de los rendimientos de los bonos del Tesoro ante nuevos datos de precios y actividad."
    }
   ]
+ },
+ {
+  "semana": "2026-12-25",
+  "items": [
+   {
+    "tema": "Cadena nacional del presidente Javier Milei",
+    "expectativa": "Seguir los anuncios económicos y regulatorios pautados para el mensaje oficial de inicio de semana."
+   },
+   {
+    "tema": "Operaciones bancarias por fin de año",
+    "expectativa": "Evaluar la liquidez en pesos ante el asueto financiero dispuesto por el Banco Central para el treinta y uno de diciembre."
+   },
+   {
+    "tema": "Minutas de la Reserva Federal",
+    "expectativa": "Analizar las actas de la última reunión para calibrar la trayectoria de la tasa de interés en dos mil veintisiete."
+   }
+  ]
  }
 ]
