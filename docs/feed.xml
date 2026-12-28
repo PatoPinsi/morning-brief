@@ -8,6 +8,14 @@
   <itunes:author>Morning Brief</itunes:author>
   <itunes:block>Yes</itunes:block>
   <item>
+    <title>Morning Brief - Lunes 28 de diciembre de 2026</title>
+    <description>Buen día a todos, feliz lunes veintiocho de diciembre de dos mil veintiséis. Les habla su equipo de mercados y les doy la bienvenida a este resumen matutino pensado para encarar la rueda con la mejor información financiera. Arrancamos la última semana del año operando en un clima internacional agita...</description>
+    <enclosure url="https://PatoPinsi.github.io/morning-brief/episodios/brief-2026-12-28.mp3" length="1659888" type="audio/mpeg"/>
+    <guid>https://PatoPinsi.github.io/morning-brief/episodios/brief-2026-12-28.mp3</guid>
+    <pubDate>Mon, 28 Dec 2026 06:49:44 -0300</pubDate>
+    <itunes:duration>05:54</itunes:duration>
+  </item>
+  <item>
     <title>Morning Brief - Viernes 25 de diciembre de 2026</title>
     <description>Muy buenos días. Hoy es viernes veinticinco de diciembre de dos mil veintiséis. Feliz Navidad para todos los que están del otro lado de la pantalla o del auricular. Arrancamos este informe especial de feriado con los tres títulos clave para ordenar el panorama antes del cierre del año. Primero, Wall...</description>
     <enclosure url="https://PatoPinsi.github.io/morning-brief/episodios/brief-2026-12-25.mp3" length="1702944" type="audio/mpeg"/>
@@ -124,16 +132,6 @@ Primero, fuerte rebote en Wall Street liderado por el sector tecnológico...</de
     <guid>https://PatoPinsi.github.io/morning-brief/episodios/brief-2026-12-09.mp3</guid>
     <pubDate>Wed, 09 Dec 2026 06:48:15 -0300</pubDate>
     <itunes:duration>05:52</itunes:duration>
-  </item>
-  <item>
-    <title>Morning Brief - Martes 8 de diciembre de 2026</title>
-    <description>Muy buenos días. Hoy es martes ocho de diciembre de dos mil veintiséis. Arrancamos este podcast matinal de mercados para encarar la jornada con la información que necesitás antes de hablar con tus clientes. Tres titulares destacados para hoy:
-
-Primero, los futuros de Wall Street intentan rebotar con...</description>
-    <enclosure url="https://PatoPinsi.github.io/morning-brief/episodios/brief-2026-12-08.mp3" length="1677168" type="audio/mpeg"/>
-    <guid>https://PatoPinsi.github.io/morning-brief/episodios/brief-2026-12-08.mp3</guid>
-    <pubDate>Tue, 08 Dec 2026 06:48:17 -0300</pubDate>
-    <itunes:duration>05:58</itunes:duration>
   </item>
 </channel>
 </rss>
