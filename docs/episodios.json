@@ -1,5 +1,13 @@
 [
  {
+  "archivo": "brief-2027-01-01.mp3",
+  "titulo": "Morning Brief - Viernes 1 de enero de 2027",
+  "resumen": "Muy buenos días a todos. Hoy es viernes primero de enero de dos mil veintisiete. Feliz Año Nuevo para todos los colegas y clientes que arrancan la temporada planificando sus carteras. En este inicio de año, tres titulares marcan la pauta: la tasa del bono del Tesoro estadounidense a diez años cerró ...",
+  "bytes": 1611072,
+  "fecha_rfc": "Fri, 01 Jan 2027 06:49:39 -0300",
+  "duracion": "05:52"
+ },
+ {
   "archivo": "brief-2026-12-31.mp3",
   "titulo": "Morning Brief - Jueves 31 de diciembre de 2026",
   "resumen": "Muy buenos días. Hoy es jueves treinta y uno de diciembre de dos mil veintiséis. Llegamos a la última rueda del año con tres claves para la apertura. Primero, Wall Street despide el año con cautela tras las minutas de la Reserva Federal que sugieren tasas altas por más tiempo y sostienen el rendimie...",
@@ -110,13 +118,5 @@
   "bytes": 1643040,
   "fecha_rfc": "Mon, 14 Dec 2026 06:49:31 -0300",
   "duracion": "05:40"
- },
- {
-  "archivo": "brief-2026-12-12.mp3",
-  "titulo": "Morning Brief - Sábado 12 de diciembre de 2026",
-  "resumen": "Muy buenos días a todos, feliz sábado doce de diciembre de dos mil veintiséis. Arrancamos el fin de semana con el resumen de mercados para que estés un paso adelante. Tres titulares para abrir el día: primero, el Tesoro renovó el noventa y uno por ciento de sus vencimientos e inyectó más de un billó...",
-  "bytes": 1653408,
-  "fecha_rfc": "Sat, 12 Dec 2026 00:22:47 -0300",
-  "duracion": "05:46"
  }
 ]
