@@ -264,5 +264,22 @@
     "expectativa": "Analizar las actas de la última reunión para calibrar la trayectoria de la tasa de interés en dos mil veintisiete."
    }
   ]
+ },
+ {
+  "semana": "2027-01-01",
+  "items": [
+   {
+    "tema": "Revisión del acuerdo con el FMI",
+    "expectativa": "Confirmar la evaluación del organismo para habilitar el desembolso de ochocientos millones de dólares."
+   },
+   {
+    "tema": "Informe de empleo no agrícola en EE. UU.",
+    "expectativa": "Evaluar el dato de nóminas para calibrar las expectativas de tasas de la Reserva Federal."
+   },
+   {
+    "tema": "Licitación de deuda del Tesoro",
+    "expectativa": "Monitorear la tasa de refinanciación frente a los abultados vencimientos de inicio de año."
+   }
+  ]
  }
 ]
